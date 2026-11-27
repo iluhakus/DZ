@@ -1,1 +1,24 @@
 
+#include <iostream>
+using namespace std;
+
+void count(int a[], int n, int b[]) {
+    b[0] = 0;
+    b[1] = 0;
+    b[2] = 0;
+    for (int i = 0; i < n; i++) {
+        if (a[i] > 0)b[0]++;
+        if (a[i] < 0)b[1]++;
+        if (a[i] == 0)b[2]++;
+    }
+}
+int main() {
+    int a[5] = { 2, -3, 0, 5, -1 };
+    int b[3];
+    count(a,5,b);
+    cout << "Dodatni: " << b[0] << endl;
+    cout << "Vid'yemni: " << b[1] << endl;
+    cout << "Nuli: " << b[2] << endl;
+    return 0;
+}
+
